@@ -1,0 +1,485 @@
+{
+  "class_names": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "dataset_sha256": "7f0ef9ce87bcd393e771af1b0a3459cfd7d5b50619c6dd086fadb9cb62de435a",
+  "target": "meningioma",
+  "mistaken_as": "notumor",
+  "baseline_best_epoch": 5,
+  "improved_best_epoch": 12,
+  "baseline_manifest_sha256": "9f47a842a9a208db9a6602ea4a6593bd854a0d2619cc0cb5963e95ea9c9fde19",
+  "improved_manifest_sha256": "9f47a842a9a208db9a6602ea4a6593bd854a0d2619cc0cb5963e95ea9c9fde19",
+  "splits": [
+    "val",
+    "test"
+  ],
+  "notes": [
+    "misclassified_rate = count(true target, predicted mistaken_as) / count(true target)",
+    "delta = improved - baseline; multiply fraction deltas by 100 for percentage points"
+  ],
+  "rows": [
+    {
+      "split": "val",
+      "scope": "overall",
+      "label": "",
+      "metric": "accuracy",
+      "unit": "fraction",
+      "baseline": 0.8471698113207548,
+      "improved": 0.8820754716981132,
+      "delta": 0.03490566037735843
+    },
+    {
+      "split": "val",
+      "scope": "overall",
+      "label": "",
+      "metric": "macro_f1",
+      "unit": "fraction",
+      "baseline": 0.8435655039855866,
+      "improved": 0.8837875008686804,
+      "delta": 0.0402219968830938
+    },
+    {
+      "split": "val",
+      "scope": "overall",
+      "label": "",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 1060,
+      "improved": 1060,
+      "delta": 0
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "glioma",
+      "metric": "precision",
+      "unit": "fraction",
+      "baseline": 0.8100358422939068,
+      "improved": 0.9201680672268907,
+      "delta": 0.11013222493298391
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "glioma",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.8100358422939068,
+      "improved": 0.7849462365591398,
+      "delta": -0.02508960573476704
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "glioma",
+      "metric": "f1",
+      "unit": "fraction",
+      "baseline": 0.8100358422939068,
+      "improved": 0.8471953578336557,
+      "delta": 0.037159515539748944
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "glioma",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 279,
+      "improved": 279,
+      "delta": 0
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "meningioma",
+      "metric": "precision",
+      "unit": "fraction",
+      "baseline": 0.8028846153846154,
+      "improved": 0.7458745874587459,
+      "delta": -0.05701002792586951
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "meningioma",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.6472868217054264,
+      "improved": 0.875968992248062,
+      "delta": 0.22868217054263562
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "meningioma",
+      "metric": "f1",
+      "unit": "fraction",
+      "baseline": 0.7167381974248928,
+      "improved": 0.8057040998217468,
+      "delta": 0.08896590239685409
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "meningioma",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 258,
+      "improved": 258,
+      "delta": 0
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "notumor",
+      "metric": "precision",
+      "unit": "fraction",
+      "baseline": 0.9418604651162791,
+      "improved": 0.9565217391304348,
+      "delta": 0.014661274014155734
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "notumor",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.9681274900398407,
+      "improved": 0.9641434262948207,
+      "delta": -0.003984063745019917
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "notumor",
+      "metric": "f1",
+      "unit": "fraction",
+      "baseline": 0.9548133595284872,
+      "improved": 0.9603174603174603,
+      "delta": 0.005504100788973121
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "notumor",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 251,
+      "improved": 251,
+      "delta": 0
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "pituitary",
+      "metric": "precision",
+      "unit": "fraction",
+      "baseline": 0.8317460317460318,
+      "improved": 0.9323308270676691,
+      "delta": 0.10058479532163733
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "pituitary",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.9632352941176471,
+      "improved": 0.9117647058823529,
+      "delta": -0.05147058823529416
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "pituitary",
+      "metric": "f1",
+      "unit": "fraction",
+      "baseline": 0.8926746166950597,
+      "improved": 0.9219330855018587,
+      "delta": 0.029258468806799054
+    },
+    {
+      "split": "val",
+      "scope": "per_class",
+      "label": "pituitary",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 272,
+      "improved": 272,
+      "delta": 0
+    },
+    {
+      "split": "val",
+      "scope": "target",
+      "label": "meningioma",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 258,
+      "improved": 258,
+      "delta": 0
+    },
+    {
+      "split": "val",
+      "scope": "target",
+      "label": "meningioma",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.6472868217054264,
+      "improved": 0.875968992248062,
+      "delta": 0.22868217054263562
+    },
+    {
+      "split": "val",
+      "scope": "target",
+      "label": "meningioma",
+      "metric": "misclassified_count",
+      "unit": "images",
+      "baseline": 9,
+      "improved": 7,
+      "delta": -2
+    },
+    {
+      "split": "val",
+      "scope": "target",
+      "label": "meningioma",
+      "metric": "misclassified_rate",
+      "unit": "fraction",
+      "baseline": 0.03488372093023256,
+      "improved": 0.027131782945736434,
+      "delta": -0.007751937984496124
+    },
+    {
+      "split": "test",
+      "scope": "overall",
+      "label": "",
+      "metric": "accuracy",
+      "unit": "fraction",
+      "baseline": 0.7169094363521216,
+      "improved": 0.779607346421786,
+      "delta": 0.06269791006966441
+    },
+    {
+      "split": "test",
+      "scope": "overall",
+      "label": "",
+      "metric": "macro_f1",
+      "unit": "fraction",
+      "baseline": 0.69203739703578,
+      "improved": 0.7716271345642596,
+      "delta": 0.07958973752847953
+    },
+    {
+      "split": "test",
+      "scope": "overall",
+      "label": "",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 1579,
+      "improved": 1579,
+      "delta": 0
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "glioma",
+      "metric": "precision",
+      "unit": "fraction",
+      "baseline": 0.7243589743589743,
+      "improved": 0.8435114503816794,
+      "delta": 0.11915247602270507
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "glioma",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.5900783289817232,
+      "improved": 0.577023498694517,
+      "delta": -0.01305483028720622
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "glioma",
+      "metric": "f1",
+      "unit": "fraction",
+      "baseline": 0.6503597122302158,
+      "improved": 0.6852713178294574,
+      "delta": 0.03491160559924156
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "glioma",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 383,
+      "improved": 383,
+      "delta": 0
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "meningioma",
+      "metric": "precision",
+      "unit": "fraction",
+      "baseline": 0.6559633027522935,
+      "improved": 0.6632653061224489,
+      "delta": 0.007302003370155408
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "meningioma",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.3611111111111111,
+      "improved": 0.6565656565656566,
+      "delta": 0.29545454545454547
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "meningioma",
+      "metric": "f1",
+      "unit": "fraction",
+      "baseline": 0.46579804560260585,
+      "improved": 0.6598984771573604,
+      "delta": 0.19410043155475454
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "meningioma",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 396,
+      "improved": 396,
+      "delta": 0
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "notumor",
+      "metric": "precision",
+      "unit": "fraction",
+      "baseline": 0.6925858951175407,
+      "improved": 0.7547892720306514,
+      "delta": 0.06220337691311073
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "notumor",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.9575,
+      "improved": 0.985,
+      "delta": 0.02749999999999997
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "notumor",
+      "metric": "f1",
+      "unit": "fraction",
+      "baseline": 0.8037775445960126,
+      "improved": 0.8546637744034707,
+      "delta": 0.05088622980745816
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "notumor",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 400,
+      "improved": 400,
+      "delta": 0
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "pituitary",
+      "metric": "precision",
+      "unit": "fraction",
+      "baseline": 0.7661290322580645,
+      "improved": 0.8833746898263027,
+      "delta": 0.11724565756823824
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "pituitary",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.95,
+      "improved": 0.89,
+      "delta": -0.05999999999999994
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "pituitary",
+      "metric": "f1",
+      "unit": "fraction",
+      "baseline": 0.8482142857142857,
+      "improved": 0.8866749688667497,
+      "delta": 0.03846068315246398
+    },
+    {
+      "split": "test",
+      "scope": "per_class",
+      "label": "pituitary",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 400,
+      "improved": 400,
+      "delta": 0
+    },
+    {
+      "split": "test",
+      "scope": "target",
+      "label": "meningioma",
+      "metric": "support",
+      "unit": "images",
+      "baseline": 396,
+      "improved": 396,
+      "delta": 0
+    },
+    {
+      "split": "test",
+      "scope": "target",
+      "label": "meningioma",
+      "metric": "recall",
+      "unit": "fraction",
+      "baseline": 0.3611111111111111,
+      "improved": 0.6565656565656566,
+      "delta": 0.29545454545454547
+    },
+    {
+      "split": "test",
+      "scope": "target",
+      "label": "meningioma",
+      "metric": "misclassified_count",
+      "unit": "images",
+      "baseline": 106,
+      "improved": 75,
+      "delta": -31
+    },
+    {
+      "split": "test",
+      "scope": "target",
+      "label": "meningioma",
+      "metric": "misclassified_rate",
+      "unit": "fraction",
+      "baseline": 0.2676767676767677,
+      "improved": 0.1893939393939394,
+      "delta": -0.07828282828282829
+    }
+  ]
+}

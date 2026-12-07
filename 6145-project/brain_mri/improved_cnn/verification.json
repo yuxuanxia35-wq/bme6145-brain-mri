@@ -1,0 +1,54 @@
+{
+  "scope": "image-level course experiment",
+  "original_cnn_files_sha256": {
+    "best.pth": "237e0a4aa16e261809d4edf14e1ab65e73c487a65a6393f319bba9dad5b84988",
+    "history.csv": "08339dfbeabdf110064a7bb4de5fd579ccfcecbce698f329439afdae5855c56a",
+    "history.json": "e9c9660abcde3a274a96daa91aa1cd90d240733afd6e8a6e7aa31796f4fbbcb8",
+    "learning_curves.png": "874034bf117c5987bbd741408c10e1eebdd08f9fc5801526ecefbebcbf0b63c1",
+    "summary.json": "1381ee2c48f4e44f89d6f370ba67702e7eecb57d917d15d944b1daed44ea31c3",
+    "test_confusion.png": "befbbc9596284c285e72b481adc806705b516f7e3e65ce98ce19915c6ef508f0",
+    "test_metrics.json": "f0228cb5d1a7b8e932c35bf51800523d6b55c85f5599459a5ae5ada706460c7b",
+    "test_samples.png": "c8beaf1f4254f4fae509d87b6d6488f2e633ac48001703be6e87119b46fc9c1a",
+    "val_confusion.png": "105e7307fb6dda9b673ba187f481b9652c7dc8e8620c992ae0a790ae1f4ebc73",
+    "val_metrics.json": "f7f0245a5663b2090143f33015d7f8f35138112803ee66ff047b96c69ff46004",
+    "val_samples.png": "beedce3216446c2a7c0fd62e4fdfc5d1f3a9fa1e8947722ab7a49106f5a31c5d"
+  },
+  "baseline_files_unchanged": true,
+  "baseline_and_improvement_split_sha256": "9f47a842a9a208db9a6602ea4a6593bd854a0d2619cc0cb5963e95ea9c9fde19",
+  "same_cpu_recomputed_test_metrics_equal_to_saved": {
+    "baseline": true,
+    "improved": true
+  },
+  "first_epoch_independent_replay": {
+    "replicated_epoch": 1,
+    "device": "cpu",
+    "seed": 42,
+    "manifest_sha256": "9f47a842a9a208db9a6602ea4a6593bd854a0d2619cc0cb5963e95ea9c9fde19",
+    "evaluated_splits": [
+      "train",
+      "val"
+    ],
+    "record": {
+      "train_loss": 0.9798810943852615,
+      "train_acc": 0.5586223165841,
+      "val_loss": 0.7388329951268322,
+      "val_acc": 0.7330188679245283,
+      "val_macro_f1": 0.7380936562571914,
+      "val_target_precision": 0.5786350148367952,
+      "val_target_recall": 0.7558139534883721,
+      "val_target_f1": 0.6554621848739496
+    },
+    "difference": {
+      "train_loss": 0.0,
+      "train_acc": 0.0,
+      "val_loss": 0.0,
+      "val_acc": 0.0,
+      "val_macro_f1": 0.0,
+      "val_target_precision": 0.0,
+      "val_target_recall": 0.0,
+      "val_target_f1": 0.0
+    }
+  },
+  "regression_tests_passed": 12,
+  "best_improved_epoch_verified": 12
+}

@@ -1,0 +1,134 @@
+{
+  "model_name": "cnn",
+  "best_epoch": 5,
+  "selection": "highest validation macro-F1, then lowest validation loss",
+  "parameters": 155012,
+  "val": {
+    "class_names": [
+      "glioma",
+      "meningioma",
+      "notumor",
+      "pituitary"
+    ],
+    "support": 1060,
+    "accuracy": 0.8471698113207548,
+    "macro_f1": 0.8435655039855866,
+    "per_class": {
+      "glioma": {
+        "precision": 0.8100358422939068,
+        "recall": 0.8100358422939068,
+        "f1": 0.8100358422939068,
+        "support": 279
+      },
+      "meningioma": {
+        "precision": 0.8028846153846154,
+        "recall": 0.6472868217054264,
+        "f1": 0.7167381974248928,
+        "support": 258
+      },
+      "notumor": {
+        "precision": 0.9418604651162791,
+        "recall": 0.9681274900398407,
+        "f1": 0.9548133595284872,
+        "support": 251
+      },
+      "pituitary": {
+        "precision": 0.8317460317460318,
+        "recall": 0.9632352941176471,
+        "f1": 0.8926746166950597,
+        "support": 272
+      }
+    },
+    "confusion_matrix": [
+      [
+        226,
+        36,
+        1,
+        16
+      ],
+      [
+        48,
+        167,
+        9,
+        34
+      ],
+      [
+        4,
+        1,
+        243,
+        3
+      ],
+      [
+        1,
+        4,
+        5,
+        262
+      ]
+    ],
+    "loss": 0.4348859701516493
+  },
+  "test": {
+    "class_names": [
+      "glioma",
+      "meningioma",
+      "notumor",
+      "pituitary"
+    ],
+    "support": 1579,
+    "accuracy": 0.7169094363521216,
+    "macro_f1": 0.69203739703578,
+    "per_class": {
+      "glioma": {
+        "precision": 0.7243589743589743,
+        "recall": 0.5900783289817232,
+        "f1": 0.6503597122302158,
+        "support": 383
+      },
+      "meningioma": {
+        "precision": 0.6559633027522935,
+        "recall": 0.3611111111111111,
+        "f1": 0.46579804560260585,
+        "support": 396
+      },
+      "notumor": {
+        "precision": 0.6925858951175407,
+        "recall": 0.9575,
+        "f1": 0.8037775445960126,
+        "support": 400
+      },
+      "pituitary": {
+        "precision": 0.7661290322580645,
+        "recall": 0.95,
+        "f1": 0.8482142857142857,
+        "support": 400
+      }
+    },
+    "confusion_matrix": [
+      [
+        226,
+        66,
+        59,
+        32
+      ],
+      [
+        76,
+        143,
+        106,
+        71
+      ],
+      [
+        4,
+        0,
+        383,
+        13
+      ],
+      [
+        6,
+        9,
+        5,
+        380
+      ]
+    ],
+    "loss": 1.0380512571848217
+  }
+}
